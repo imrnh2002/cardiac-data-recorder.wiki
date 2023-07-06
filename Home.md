@@ -13,7 +13,7 @@ The following mobile application assists the user to trackdown their blood press
 
 <table>
 <tr>
-  <td> ![Imran](https://avatars.githubusercontent.com/u/57320222?v=4) </td>
-  <td> ![Turjo](https://scontent.fjsr8-1.fna.fbcdn.net/v/t39.30808-1/330864127_880033583245888_30719060835455998_n.jpg?stp=dst-jpg_p200x200&_nc_cat=106&cb=99be929b-3346023f&ccb=1-7&_nc_sid=7206a8&_nc_eui2=AeFy0DFNJeMZxgAcQvf_1-FSwEKOpaWCrzjAQo6lpYKvOMtvlfhrF0rVY9Xo8wq0lEq4l--BW9SvOsTjtC2fmRC_&_nc_ohc=v_pzxFWKocYAX-Yizne&_nc_ht=scontent.fjsr8-1.fna&oh=00_AfDQ-CDu9y5DpxOWmCLfmYVy23LfNvoyCMdPTz3Jl4ggzg&oe=64AA1667) </td>
+  <td> ![](https://avatars.githubusercontent.com/u/57320222?v=4) </td>
+  <td> ![](https://scontent.fjsr8-1.fna.fbcdn.net/v/t39.30808-1/330864127_880033583245888_30719060835455998_n.jpg?stp=dst-jpg_p200x200&_nc_cat=106&cb=99be929b-3346023f&ccb=1-7&_nc_sid=7206a8&_nc_eui2=AeFy0DFNJeMZxgAcQvf_1-FSwEKOpaWCrzjAQo6lpYKvOMtvlfhrF0rVY9Xo8wq0lEq4l--BW9SvOsTjtC2fmRC_&_nc_ohc=v_pzxFWKocYAX-Yizne&_nc_ht=scontent.fjsr8-1.fna&oh=00_AfDQ-CDu9y5DpxOWmCLfmYVy23LfNvoyCMdPTz3Jl4ggzg&oe=64AA1667) </td>
 
 </table>
