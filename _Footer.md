@@ -1,5 +1,6 @@
-## Application route
+# Footer
 
+## Application Route: 
 ### If logged in for the first time:
 
 > &nbsp;&nbsp;&nbsp;&nbsp;MainActivity &rarr; Authentication &rarr; Inside the app.
