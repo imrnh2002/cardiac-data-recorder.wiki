@@ -2,8 +2,8 @@
 <table>
 
 <tr>
-<th>##Application workflow</th>
-<th>##Team </th> 
+<th>## Application workflow</th>
+<th>## Team </th> 
 
 </tr>
 
