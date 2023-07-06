@@ -1,4 +1,4 @@
-<footer>
+
 <table>
 
 <tr>
@@ -20,4 +20,3 @@
 </tr>
 
 </table>
-</footer>
