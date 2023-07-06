@@ -8,6 +8,11 @@ The following mobile application assists the user to trackdown their blood press
 * Delete any data whenever the data is not necessary anymore.
 * Unusal blood pressures are red-marked to warn the user.
 
+# Technologies used
+* Android with Java
+* Firebase Authentication
+* Firebase realtime database as storage and caching service.
+
 
 # Contributors
 ![](https://avatars.githubusercontent.com/u/57320222?v=4)
