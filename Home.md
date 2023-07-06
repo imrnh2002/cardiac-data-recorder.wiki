@@ -18,7 +18,8 @@ The following mobile application assists the user to trackdown their blood press
 
 <table>
 <tr>
-<td><img width="300" src="https://avatars.githubusercontent.com/u/57320222?v=4"/></td>
+<td><img width="190" src="https://avatars.githubusercontent.com/u/57320222?v=4"/></td>
+<td> <img width="190" src="https://scontent.fjsr8-1.fna.fbcdn.net/v/t39.30808-6/330864127_880033583245888_30719060835455998_n.jpg?_nc_cat=106&cb=99be929b-3346023f&ccb=1-7&_nc_sid=09cbfe&_nc_eui2=AeFy0DFNJeMZxgAcQvf_1-FSwEKOpaWCrzjAQo6lpYKvOMtvlfhrF0rVY9Xo8wq0lEq4l--BW9SvOsTjtC2fmRC_&_nc_ohc=v_pzxFWKocYAX-Yizne&_nc_ht=scontent.fjsr8-1.fna&oh=00_AfB_pbv7NEOYmx9tqJVt260z6ygumU0L93ZpGssaYzanQw&oe=64ABD6DD"> </td>
 
 </tr>
 
