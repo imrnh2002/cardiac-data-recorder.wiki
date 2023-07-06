@@ -8,10 +8,36 @@
 </tr>
 
 <tr>
-<td><h3>App</h3>Insert, Update, Delete, bp validation</td>
-<td> <h3>App</h3>Splash screen, authentication</td>
+<td><h3>App</h3>Insert, Update, Delete design and service development</td>
+<td> <h3>App</h3>Splash screen, authentication design and service development</td>
 </tr>
 
 <tr>
+<td> 
+<br>
+
+* **Github wiki**
+* **Unit Testing**
+* **UI mockup**
+* **UML Diagram**
+* **Work distribution**
+* **Unit Testing videos**
+
+<br>
+</td>
+
+
+<td> 
+<b>
+
+* Readme
+* UI Testing
+* Storyboarding
+* UI testing videos
+* App demo
+
+</td>
+
 </tr>
+
 </table>
