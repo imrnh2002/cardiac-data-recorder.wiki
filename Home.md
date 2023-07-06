@@ -17,12 +17,20 @@ The following mobile application assists the user to trackdown their blood press
 # Contributors
 
 <table>
-  <tr>
-  <td> ### Imran Hossen
-**Roll: 1907012** </td>
+<tr>
+<td><img width="300" src="https://avatars.githubusercontent.com/u/57320222?v=4"/></td>
 
-<td> ### Chinmoy Modak Turjo
-**Roll: 1907003** </td>
 </tr>
+
+  <tr>
+  <td> <h3> Imran Hossen </h3></td>
+
+<td> <h3> Chinmoy Modak Turjo </h3></td>
+</tr>
+
+
+<tr>
+<td> <b>Roll:</b> 1907012 </td>
+<td>  <b>Roll:</b> 1907003 </td>
 </table>
 
