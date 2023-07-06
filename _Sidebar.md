@@ -9,13 +9,13 @@
 
 <tr>
 <td> 
-    * <a href="...." alt="ui mockup">UI Mockup</a> <br>
-    * <a href="...." alt="uml_diagram">UML diagram</a> <br>
-    * <a href="...." alt="story_boarding">Story boarding</a> <br>
+    * <a href="UI Mockup" alt="ui mockup">UI Mockup</a> <br>
+    * <a href="UML diagram" alt="uml_diagram">UML diagram</a> <br>
+    * <a href="Story boarding" alt="story_boarding">Story boarding</a> <br>
 </td>
 
 <td>
-    * <a href="..." alt="Work distribution">Work Distribution</a> <br>
+    * <a href="Work Distribution" alt="Work distribution">Work Distribution</a> <br>
 </td>
 </tr>
 
