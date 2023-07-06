@@ -8,10 +8,11 @@
 </tr>
 
 <tr>
-<td>
+<td> <font size="20px">
     * <a href="...." alt="ui mockup">UI Mockup</a> <br>
     * <a href="...." alt="uml_diagram">UML diagram</a> <br>
     * <a href="...." alt="story_boarding">Story boarding</a> <br>
+</font>
 </td>
 
 <td>
