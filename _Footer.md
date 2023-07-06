@@ -12,7 +12,11 @@
 
 **The application saves login information**
 
-### Contributor's profile
+
+***
+
+
+## Contributor's profile
 
 <table width="700" border="0">
 <tr>
