@@ -15,8 +15,7 @@
 </td>
 
 <td>
-    
-    * <a href="..." alt="Work distribution">Work Distribution</a>
+    * <a href="..." alt="Work distribution">Work Distribution</a> <br>
     * <a href="..." alt="Work distribution">Work Distribution</a>
 </td>
 </tr>
