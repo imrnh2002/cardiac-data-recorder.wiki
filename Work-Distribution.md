@@ -17,9 +17,9 @@
 <br>
 
 * **Github wiki**
+* **UML Diagram**
 * **Unit Testing**
 * **UI mockup**
-* **UML Diagram**
 * **Work distribution**
 * **Unit Testing videos**
 
